@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101c2c">
+<title>EcoFlow 社区运营案例｜新媒体运营作品集</title>
+<style>
+:root{
+  --ink:#142235;--navy:#101c2c;--navy2:#17283d;--paper:#f5f3ed;--white:#fff;
+  --muted:#687789;--line:#dce2e5;--lime:#c9f36a;--cyan:#80d9d0;--orange:#ff9c70;
+  --shadow:0 18px 55px rgba(16,28,44,.10);--radius:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+nav{position:sticky;top:0;z-index:20;background:rgba(16,28,44,.94);backdrop-filter:blur(12px);color:#fff;border-bottom:1px solid rgba(255,255,255,.1)}
+.navin{height:66px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-size:13px;letter-spacing:.16em;font-weight:800}.brand span{color:var(--lime)}
+.navlinks{display:flex;gap:25px;font-size:12px;color:#c5cfda}.navlinks a:hover{color:var(--lime)}
+.hero{background:var(--navy);color:#fff;position:relative;overflow:hidden;padding:88px 0 76px}
+.hero:before{content:"";position:absolute;width:560px;height:560px;border:1px solid rgba(201,243,106,.18);border-radius:50%;right:-120px;top:-220px;box-shadow:0 0 0 55px rgba(201,243,106,.025),0 0 0 110px rgba(201,243,106,.02)}
+.hero:after{content:"";position:absolute;width:260px;height:260px;background:var(--lime);filter:blur(130px);opacity:.13;right:9%;bottom:-150px}
+.eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--lime);font-weight:800}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:65px;align-items:center;position:relative;z-index:1}
+h1{font-size:clamp(38px,5.4vw,66px);line-height:1.13;letter-spacing:-.045em;margin:20px 0 22px;max-width:740px}
+h1 em{font-style:normal;color:var(--lime)}
+.hero p{color:#c4cfda;font-size:16px;max-width:660px;margin:0 0 30px}
+.tags{display:flex;flex-wrap:wrap;gap:9px}.tag{border:1px solid rgba(255,255,255,.22);border-radius:99px;padding:7px 12px;font-size:11px;color:#dbe3e9}
+.hero-art{min-height:310px;position:relative;display:grid;place-items:center}
+.orbit{width:260px;height:260px;border:1px solid rgba(201,243,106,.45);border-radius:50%;position:relative;display:grid;place-items:center}
+.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid rgba(128,217,208,.35);border-radius:50%;inset:28px}
+.orbit:after{inset:62px;border-color:rgba(255,255,255,.2)}
+.core{width:108px;height:108px;background:var(--lime);color:var(--navy);border-radius:30px;display:grid;place-items:center;text-align:center;font-weight:900;line-height:1.2;transform:rotate(-8deg);box-shadow:0 15px 45px rgba(201,243,106,.18)}
+.orbit-label{position:absolute;background:#20354c;border:1px solid #496075;border-radius:12px;padding:9px 12px;font-size:11px;color:#e9f0f4}
+.ol1{top:15px;left:-25px}.ol2{right:-35px;top:95px}.ol3{bottom:12px;left:10px}
+.hero-foot{display:flex;gap:22px;align-items:center;margin-top:34px;color:#aab8c6;font-size:11px}.hero-foot b{color:#fff}
+.section{padding:82px 0}.section.dark{background:var(--navy);color:#fff}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+.kicker{font-size:11px;color:#82909e;letter-spacing:.18em;font-weight:800}.dark .kicker{color:var(--lime)}
+h2{font-size:clamp(27px,3.4vw,42px);line-height:1.2;letter-spacing:-.035em;margin:9px 0 0}
+.section-intro{max-width:470px;color:var(--muted);font-size:14px;margin:0}.dark .section-intro{color:#b2bfcb}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:-1px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:23px 22px;box-shadow:var(--shadow)}
+.kpi strong{display:block;font-size:42px;line-height:1.1;letter-spacing:-.05em;color:var(--ink)}
+.kpi strong span{font-size:20px;color:#77913b}
+.kpi p{font-size:12px;color:var(--muted);margin:10px 0 0}.kpi small{display:block;color:#9aa5af;font-size:10px;margin-top:10px}
+.problem-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.problem{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;position:relative;overflow:hidden}
+.problem .num{font-size:11px;color:#8b98a5;letter-spacing:.14em;font-weight:800}
+.problem h3{font-size:20px;margin:12px 0 8px}.problem p{color:var(--muted);font-size:13px;margin:0}
+.problem .impact{margin-top:22px;padding-top:16px;border-top:1px solid var(--line);font-size:12px;color:#a35c3d}
+.problem .impact b{font-size:25px;color:var(--orange);margin-right:5px}
+.star{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.star-card{border-radius:18px;padding:22px;background:var(--navy2);border:1px solid #31465c;min-height:210px}
+.star-card .letter{font-size:42px;font-weight:900;color:var(--lime);line-height:1}
+.star-card h3{margin:12px 0 8px;font-size:16px}.star-card p{margin:0;color:#c0ccd7;font-size:12px}
+.star-card .mini{margin-top:17px;color:#91a5b7;font-size:10px}
+.insight{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:center}
+.insight-copy h3{font-size:27px;line-height:1.25;margin:12px 0}
+.insight-copy p{color:#b9c6d1;font-size:14px}
+.insight-visual{background:#17283d;border:1px solid #354b61;border-radius:24px;padding:24px}
+.signal{display:grid;grid-template-columns:130px 1fr;gap:15px;align-items:center;padding:16px 0;border-bottom:1px solid #34495e}
+.signal:last-child{border-bottom:0}
+.signal-label{font-size:12px;color:#e9f0f4;font-weight:700}
+.signal-label span{display:block;font-size:10px;color:#8fa2b4;font-weight:400;margin-top:3px}
+.signal-bar{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.pill{font-size:10px;padding:6px 9px;border-radius:7px;background:#2a4056;color:#d9e4eb}
+.pill.lime{background:var(--lime);color:var(--navy);font-weight:800}
+.pill.cyan{background:#234c50;color:#a7eee4}
+.arrow{color:var(--lime);font-size:18px}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;align-items:stretch}
+.flow-step{background:#fff;border:1px solid var(--line);border-radius:18px;padding:20px;position:relative}
+.flow-step:not(:last-child):after{content:"→";position:absolute;right:-17px;top:46%;z-index:2;color:#87944e;font-size:22px;font-weight:800}
+.flow-step .step{font-size:10px;color:#8c9aa7;letter-spacing:.15em;font-weight:800}
+.flow-step h3{font-size:16px;margin:10px 0 8px}
+.flow-step p{font-size:12px;color:var(--muted);margin:0}
+.flow-step .out{margin-top:16px;padding-top:12px;border-top:1px solid var(--line);font-size:11px;color:#59712a;font-weight:700}
+.channel-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.channel{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.channel-top{padding:18px 20px;background:#e9eee7;display:flex;align-items:center;justify-content:space-between}
+.channel-top b{font-size:14px}.channel-top span{font-size:10px;color:#71805a}
+.channel-body{padding:19px 20px}.channel-body p{font-size:12px;color:var(--muted);margin:0 0 12px}
+.channel-body ul{padding-left:17px;margin:0;font-size:12px;color:#425267}.channel-body li{margin:5px 0}
+.mock{background:#f3f6f5;border:1px solid #dbe4e0;border-radius:13px;padding:12px;margin-top:15px}
+.mock-head{display:flex;gap:7px;align-items:center;font-size:10px;color:#63766e}
+.dot{width:7px;height:7px;border-radius:50%;background:#a9bcaa}
+.mock-line{height:7px;background:#dce5df;border-radius:10px;margin-top:9px}.mock-line.short{width:58%}.mock-line.mid{width:78%}
+.content-layout{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.content-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+.content-card h3{font-size:17px;margin:0 0 7px}.content-card>p{font-size:12px;color:var(--muted);margin:0 0 18px}
+.compare{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.compare div{border-radius:13px;padding:15px;background:#f2f4f1}
+.compare div:last-child{background:#edf5dc}
+.compare small{font-size:10px;color:#84918b}.compare b{display:block;font-size:13px;margin:7px 0}.compare p{font-size:11px;color:#687789;margin:0}
+.metric-bars{display:grid;gap:15px}
+.metric-row{display:grid;grid-template-columns:100px 1fr 48px;gap:10px;align-items:center;font-size:11px}
+.track{height:9px;background:#e8ece7;border-radius:99px;overflow:hidden}
+.fill{height:100%;width:var(--w);background:#a8c95a;border-radius:99px}
+.metric-row b{text-align:right;font-size:12px}
+.results{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.result-main{background:var(--lime);color:var(--navy);border-radius:22px;padding:27px}
+.result-main .big{font-size:64px;line-height:1;font-weight:900;letter-spacing:-.06em}
+.result-main h3{font-size:18px;margin:12px 0 5px}.result-main p{font-size:12px;margin:0;opacity:.78}
+.result-side{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.result-mini{background:#20354a;border:1px solid #3a5066;border-radius:17px;padding:18px}
+.result-mini b{font-size:31px;color:var(--lime);display:block;line-height:1.1}
+.result-mini span{font-size:11px;color:#c2ced8;display:block;margin-top:8px}
+.result-mini small{font-size:9px;color:#8499aa}
+.contribution{display:grid;grid-template-columns:.8fr 1.2fr;gap:35px;align-items:start}
+.contribution h3{font-size:26px;line-height:1.25;margin:10px 0}
+.contribution p{font-size:13px;color:#b9c6d1}
+.tasks{display:grid;gap:10px}
+.task{display:grid;grid-template-columns:38px 1fr;gap:14px;padding:16px;border:1px solid #34495e;background:#17283d;border-radius:15px}
+.task .icon{width:34px;height:34px;border-radius:10px;background:#2c4358;color:var(--lime);display:grid;place-items:center;font-weight:900}
+.task b{font-size:13px;color:#fff}.task p{font-size:11px;margin:4px 0 0;color:#aebdca}
+.note{font-size:11px;color:#8c9baa;margin-top:20px;border-left:2px solid var(--lime);padding-left:12px}
+.footer{background:#0b1522;color:#aab7c4;padding:35px 0;font-size:11px}
+.footer-in{display:flex;justify-content:space-between;gap:20px;align-items:center}
+.footer b{color:#fff}
+@media(max-width:850px){
+ .hero-grid,.insight,.contribution{grid-template-columns:1fr}
+ .hero-art{min-height:260px}.hero{padding:65px 0}
+ .kpis{grid-template-columns:repeat(2,1fr)}
+ .star{grid-template-columns:repeat(2,1fr)}
+ .flow{grid-template-columns:repeat(2,1fr)}
+ .flow-step:nth-child(2):after{display:none}
+ .channel-grid{grid-template-columns:1fr}
+ .section-head{display:block}.section-intro{margin-top:14px}
+}
+@media(max-width:560px){
+ .wrap{width:min(100% - 30px,1160px)}
+ .navlinks{gap:12px;font-size:10px}.brand{font-size:11px}
+ .hero-grid{gap:10px}h1{font-size:39px}
+ .hero-art{transform:scale(.86);margin:-10px 0}
+ .kpis,.problem-grid,.star,.flow,.content-layout,.results{grid-template-columns:1fr}
+ .result-side{grid-template-columns:1fr 1fr}
+ .flow-step:after{display:none!important}
+ .signal{grid-template-columns:1fr;gap:8px}
+ .footer-in{display:block}.footer-in span{display:block;margin-top:8px}
+ .section{padding:60px 0}
+}
+@media print{
+ nav{position:static}.hero{padding:45px 0}.section{padding:45px 0}
+ .kpi,.problem,.content-card,.channel,.flow-step{box-shadow:none;break-inside:avoid}
+ body{background:#fff}
+}
+
+.visual-shot{margin-top:15px;border:1px solid #dbe4e0;border-radius:13px;overflow:hidden;background:#f3f6f5}
+.visual-shot img{display:block;width:100%;height:150px;object-fit:cover}
+.visual-shot .source{display:flex;justify-content:space-between;gap:10px;padding:8px 11px;font-size:9px;color:#718078;background:#f7f9f7}
+.visual-shot .source a{color:#59712a;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:560px){.visual-shot img{height:180px}}
+
+
+.before-after{border:1px solid #e2e8e1;border-radius:13px;overflow:hidden;margin-top:14px}
+.ba-head,.ba-row{display:grid;grid-template-columns:1.45fr .72fr .72fr .82fr;gap:8px;align-items:center;padding:10px 11px}
+.ba-head{background:#f0f3ed;color:#748174;font-size:9px;font-weight:800;letter-spacing:.04em}
+.ba-row{border-top:1px solid #edf0eb;font-size:10px;color:#687789}
+.ba-row b{font-size:10px;color:#405064;font-weight:650}
+.ba-row span{font-variant-numeric:tabular-nums}
+.ba-row .after{color:#547324;font-weight:800}
+.ba-row strong{font-size:10px;color:#537324;text-align:right}
+.ba-foot{margin-top:12px;padding:10px 12px;background:#f0f5e6;border-radius:10px;color:#5f713e;font-size:10px;line-height:1.55}
+@media(max-width:560px){
+ .ba-head,.ba-row{grid-template-columns:1.25fr .65fr .72fr .78fr;gap:5px;padding:9px 7px}
+ .ba-head{font-size:8px}.ba-row,.ba-row b,.ba-row strong{font-size:9px}
+}
+
+
+/* Four-channel execution: 2 columns x 2 rows on desktop */
+.channel-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}
+.channel{height:100%}
+.channel-body{min-width:0}
+@media(max-width:700px){.channel-grid{grid-template-columns:1fr}}
+
+/* Refined two-column channel cards and six-metric comparison dashboard */
+.channel-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.channel{box-shadow:var(--shadow);display:flex;flex-direction:column}
+.channel-top{padding:20px 22px}
+.channel-body{padding:21px 22px;display:flex;flex-direction:column;flex:1}
+.channel-body ul{line-height:1.75}
+.channel-icon{width:38px;height:38px;border-radius:12px;background:#eaf2d9;color:#526c25;display:grid;place-items:center;font-size:19px;margin-bottom:13px}
+.channel-top .channel-heading{display:flex;align-items:center;gap:11px}
+.channel-top .channel-heading b{font-size:15px}
+.channel-note{margin-top:auto;padding:13px 15px;background:#f2f5ee;border-radius:12px;color:#5d6d4c;font-size:11px;line-height:1.65}
+.tradein-link{display:inline-flex;align-items:center;gap:7px;margin-top:14px;padding:10px 14px;border-radius:9px;background:var(--navy);color:#fff!important;font-size:11px;font-weight:750;width:max-content}
+.tradein-link:hover{background:#29425b}
+.metric-dashboard{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.metric-tile{border:1px solid #e2e8e1;border-radius:15px;padding:16px;background:#fff;min-width:0}
+.metric-title{display:flex;align-items:center;gap:9px;color:#435266;font-size:11px;font-weight:750;min-height:28px}
+.metric-icon{width:28px;height:28px;flex:0 0 28px;border-radius:9px;background:#eff4e7;color:#59752d;display:grid;place-items:center;font-size:14px}
+.metric-values{display:flex;align-items:center;gap:8px;margin-top:13px;flex-wrap:wrap}
+.metric-before{font-size:12px;color:#87929b;text-decoration:line-through}
+.metric-arrow{color:#9aaa8a;font-size:14px}
+.metric-after{font-size:20px;line-height:1.1;color:#405d20;font-weight:850;letter-spacing:-.03em}
+.metric-change{display:inline-block;margin-top:10px;padding:4px 8px;border-radius:99px;background:#edf5df;color:#56732b;font-size:10px;font-weight:800}
+.metric-footnote{margin-top:13px;font-size:10px;color:#87918a;line-height:1.6}
+@media(max-width:850px){.channel-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.metric-dashboard{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.channel-grid{grid-template-columns:1fr}}
+@media(max-width:560px){.metric-dashboard{grid-template-columns:1fr}.channel-top{padding:17px}.channel-body{padding:18px}}
+
+</style>
+</head>
+<body>
+<nav><div class="wrap navin">
+  <div class="brand">PORTFOLIO <span>/</span> CONTENT & COMMUNITY</div>
+  <div class="navlinks"><a href="#challenge">项目背景</a><a href="#insight">用户洞察</a><a href="#strategy">运营策略</a><a href="#channels">内容与渠道</a><a href="#impact">项目成果</a></div>
+</div></nav>
+
+<header class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <div class="eyebrow">CROSS-BORDER E-COMMERCE · COMMUNITY GROWTH</div>
+   <h1>把复杂的产品，<br><em>讲成用户听得懂的价值。</em></h1>
+   <p>EcoFlow「进化系列」社群专项运营｜从海外用户需求洞察出发，以内容教育建立信任，再通过跨渠道运营推动转化。</p>
+   <div class="tags"><span class="tag">海外用户洞察</span><span class="tag">社群内容运营</span><span class="tag">KOL 内容合作</span><span class="tag">数据驱动增长</span></div>
+   <div class="hero-foot"><span><b>项目周期</b> · 2 周核心执行</span><span><b>项目场景</b> · 新品推广 / 用户升级</span><span><b>品牌</b> · EcoFlow</span></div>
+  </div>
+  <div class="hero-art">
+   <div class="orbit">
+    <div class="core">USER<br>INSIGHT</div>
+    <div class="orbit-label ol1">01 需求洞察</div>
+    <div class="orbit-label ol2">02 内容教育</div>
+    <div class="orbit-label ol3">03 信任转化</div>
+   </div>
+  </div>
+ </div>
+</header>
+
+<main>
+<section class="section" id="impact" style="padding-bottom:48px">
+ <div class="wrap">
+  <div class="section-head">
+   <div><div class="kicker">PROJECT IMPACT / 核心结果</div><h2>用运营结果证明内容的价值</h2></div>
+   <p class="section-intro">项目执行两周后，社群触达用户的转化表现明显优于同期未触达用户；内容与社群运营也成为新品增长的重要推动因素。</p>
+  </div>
+  <div class="kpis">
+   <div class="kpi"><strong>+52<span>%</span></strong><p>社群用户 CVR 提升</p><small>相较同期未触达用户</small></div>
+   <div class="kpi"><strong>-35<span>%</span></strong><p>参数混淆类客服咨询</p><small>反映产品理解成本下降</small></div>
+   <div class="kpi"><strong>+20<span>%</span></strong><p>新品推送邮件 CTR</p><small>通过内容与推送策略优化</small></div>
+   <div class="kpi"><strong>18<span>%</span></strong><p>以旧换新订单占比</p><small>Trade-in 成为订单增长引擎</small></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="challenge" style="padding-top:35px">
+ <div class="wrap">
+  <div class="section-head">
+   <div><div class="kicker">S / SITUATION</div><h2>产品越丰富，用户却越难做决定</h2></div>
+   <p class="section-intro">2025 年下半年，EcoFlow 平均每月推出 1–2 款新品，产品覆盖从便携式 3C 充电宝到全屋备电系统。快速扩张也带来了新的用户认知问题。</p>
+  </div>
+  <div class="problem-grid">
+   <article class="problem">
+    <div class="num">PAIN POINT 01 / NEW CUSTOMERS</div>
+    <h3>产品选择困难，临门一脚流失</h3>
+    <p>新老产品容量段与功能存在重叠，命名规则和技术参数复杂。潜在用户难以判断不同产品的适用场景，影响购买决策。</p>
+    <div class="impact"><b>-15%</b> 往期新品活动购物车结算率</div>
+   </article>
+   <article class="problem">
+    <div class="num">PAIN POINT 02 / EXISTING CUSTOMERS</div>
+    <h3>升级价值不清晰，老用户不愿复购</h3>
+    <p>老用户无法快速理解新旧产品差异，原有设备的价值感知受到影响，缺少升级动力，复购周期被拉长。</p>
+    <div class="impact">核心阻碍：<b style="font-size:17px">价值感知断层</b></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="section dark" id="insight">
+ <div class="wrap">
+  <div class="section-head">
+   <div><div class="kicker">USER INSIGHT / 海外用户需求挖掘</div><h2>不是猜用户想要什么，而是从行为与反馈中找答案</h2></div>
+   <p class="section-intro">将社群反馈、站内行为和客服问题放在一起交叉验证，识别用户在购买前与升级决策中的真实障碍。</p>
+  </div>
+  <div class="insight">
+   <div class="insight-copy">
+    <div class="eyebrow">FROM SIGNALS TO NEEDS</div>
+    <h3>用户问的是参数，<br>真正需要的是“怎么选”。</h3>
+    <p>我参与复盘独立站 User Flow、社群 NPS 调研与客服咨询数据。通过不同来源的信号相互印证，发现问题并不只是价格，而是用户难以把技术参数转化为自己的使用场景。</p>
+    <p>这也决定了运营策略：先解决理解问题，再建立产品信任，最后降低升级门槛。</p>
+   </div>
+   <div class="insight-visual">
+    <div class="signal"><div class="signal-label">独立站行为流<span>User Flow</span></div><div class="signal-bar"><span class="pill">浏览产品</span><span class="arrow">→</span><span class="pill">加入购物车</span><span class="arrow">→</span><span class="pill lime">结算流失</span></div></div>
+    <div class="signal"><div class="signal-label">社群反馈<span>NPS / Community</span></div><div class="signal-bar"><span class="pill">用户评价</span><span class="pill">产品疑问</span><span class="pill cyan">理解差异困难</span></div></div>
+    <div class="signal"><div class="signal-label">客服咨询<span>Customer Service</span></div><div class="signal-bar"><span class="pill">容量参数</span><span class="pill">功能比较</span><span class="pill lime">选型成本高</span></div></div>
+    <div class="signal"><div class="signal-label">洞察结论<span>Core Need</span></div><div class="signal-bar"><span class="pill lime">需要清晰的场景化选型指导</span><span class="pill cyan">需要可信的升级理由</span></div></div>
+   </div>
+  </div>
+  <p class="note">说明：报告记录了独立站行为流、社群 NPS 调研及客服咨询数据的复盘；未提供具体社交平台名称、帖子抓取量或平台用户画像，因此此处不将其包装为未经证实的社媒监听数据。</p>
+ </div>
+</section>
+
+<section class="section" id="strategy">
+ <div class="wrap">
+  <div class="section-head">
+   <div><div class="kicker">T / TASK + A / ACTION</div><h2>把用户洞察，转化为一套内容运营方案</h2></div>
+   <p class="section-intro">参与策划并落地「EcoFlow 进化系列（The Evolution Series）」社群专项活动，确立“认知—信任—转化”目标，坚持“教育先行，转化跟进”。</p>
+  </div>
+  <div class="flow">
+   <div class="flow-step"><div class="step">01 / AWARENESS</div><h3>降低理解门槛</h3><p>把抽象参数翻译成真实场景价值，让用户知道不同容量段产品适合谁、解决什么问题。</p><div class="out">内容目标：看得懂</div></div>
+   <div class="flow-step"><div class="step">02 / TRUST</div><h3>用专业内容建立信任</h3><p>联动储能领域 KOL 开展拆机实测直播，输出产品选型指南与真实使用场景内容。</p><div class="out">内容目标：信得过</div></div>
+   <div class="flow-step"><div class="step">03 / CONVERSION</div><h3>降低升级决策成本</h3><p>推动 Trade-in 官方板块上线，将旧设备估值与新品优惠绑定，并在社群公示成功案例。</p><div class="out">转化目标：愿意换</div></div>
+   <div class="flow-step"><div class="step">04 / OPTIMIZATION</div><h3>用数据持续迭代</h3><p>跟踪阅读、邮件打开与点击、用户咨询和转化数据，及时调整内容形式、标题与推送时间。</p><div class="out">运营目标：持续优化</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="section" style="background:#e9ede6" id="channels">
+ <div class="wrap">
+  <div class="section-head">
+   <div><div class="kicker">CHANNEL EXECUTION / 内容与渠道</div><h2>多渠道协同，覆盖用户决策链路</h2></div>
+   <p class="section-intro">围绕用户认知、产品信任与购买转化，协同社群、KOL、官方触达渠道及 Trade-in 项目。</p>
+  </div>
+  <div class="channel-grid">
+   <article class="channel">
+    <div class="channel-top"><div class="channel-heading"><b>社群内容运营</b></div><span>COMMUNITY</span></div>
+    <div class="channel-body">
+     <div class="channel-icon" aria-hidden="true">◎</div>
+     <p>持续跟进海外社群中的提问、评论与讨论，识别产品认知和使用场景需求，并转化为内容选题。</p>
+     <ul>
+      <li>归纳高频问题，明确内容主题与沟通重点</li>
+      <li>围绕家庭备电、户外用电等场景策划内容</li>
+      <li>跟踪互动反馈，迭代内容表达与选题</li>
+     </ul>
+     <div class="visual-shot">
+      <img src="https://us.ecoflow.com/cdn/shop/files/1-2480-1400_fe7639c4-dbda-468d-9b29-09373ac29798.jpg?v=1779442258&amp;width=2480" alt="EcoFlow home backup power use case" loading="lazy">
+      <div class="source"><span>Home backup use case</span><a href="https://www.ecoflow.com/us/delta-pro-ultra" target="_blank" rel="noopener">EcoFlow US</a></div>
+     </div>
+     <div class="channel-note">运营产出：将用户反馈沉淀为选题，提升内容与真实需求的相关性。</div>
+    </div>
+   </article>
+   <article class="channel">
+    <div class="channel-top"><div class="channel-heading"><b>KOL 内容合作</b></div><span>INFLUENCER MARKETING</span></div>
+    <div class="channel-body">
+     <div class="channel-icon" aria-hidden="true">✳</div>
+     <p>联动储能领域 KOL，以专业测评和真实体验补充品牌内容，帮助用户理解产品差异与适用场景。</p>
+     <ul>
+      <li>围绕产品特点与用户疑问梳理合作内容方向</li>
+      <li>结合拆机实测、直播及产品选型指南呈现产品价值</li>
+      <li>借助第三方体验内容增强信息可信度</li>
+     </ul>
+     <div class="mock" aria-label="KOL content format illustration">
+      <div class="mock-head"><span class="dot"></span> CREATOR CONTENT / PRODUCT REVIEW</div>
+      <div class="mock-line"></div><div class="mock-line mid"></div><div class="mock-line short"></div>
+     </div>
+     <div class="channel-note">内容重点：以专业视角解释产品性能，减少用户选型疑虑。</div>
+    </div>
+   </article>
+   <article class="channel">
+    <div class="channel-top"><div class="channel-heading"><b>App Push + EDM</b></div><span>CRM ACTIVATION</span></div>
+    <div class="channel-body">
+     <div class="channel-icon" aria-hidden="true">✉</div>
+     <p>配合新品推广与用户升级节点，通过 App Push 和 EDM 触达目标用户，推动内容阅读与后续转化。</p>
+     <ul>
+      <li>围绕推广目标提炼标题、核心卖点与行动指引</li>
+      <li>优化邮件内容结构，突出产品教育与场景价值</li>
+      <li>跟踪打开、点击及转化表现，复盘推送效果</li>
+     </ul>
+     <div class="mock" aria-label="App push and email content illustration">
+      <div class="mock-head"><span class="dot"></span> APP PUSH / EMAIL CAMPAIGN</div>
+      <div class="mock-line"></div><div class="mock-line mid"></div><div class="mock-line short"></div>
+     </div>
+     <div class="channel-note">优化方向：缩短理解路径，让用户快速获取新品信息并采取行动。</div>
+    </div>
+   </article>
+   <article class="channel">
+    <div class="channel-top"><div class="channel-heading"><b>Trade-in 官方板块上线</b></div><span>PROJECT OWNERSHIP</span></div>
+    <div class="channel-body">
+     <div class="channel-icon" aria-hidden="true">↗</div>
+     <p><strong>我全权负责 Trade-in 板块的推动与落地。</strong>围绕老用户升级需求，推动以旧换新机制形成清晰的官方参与入口。</p>
+     <ul>
+      <li>梳理换新需求、旧设备估值及优惠信息</li>
+      <li>推动官方页面内容与用户参与路径落地</li>
+      <li>跟进页面上线，并结合社群内容进行传播</li>
+     </ul>
+     <div class="visual-shot">
+      <img src="https://us.ecoflow.com/cdn/shop/files/2-2480-1400_616ea416-d2e9-4671-a71c-0fbdde3d7c88.jpg?v=1779442276&amp;width=2480" alt="EcoFlow product upgrade information" loading="lazy">
+      <div class="source"><span>Product upgrade information</span><a href="https://www.ecoflow.com/us/trade-in" target="_blank" rel="noopener">EcoFlow US Trade-in</a></div>
+     </div>
+     <a class="tradein-link" href="https://www.ecoflow.com/us/trade-in" target="_blank" rel="noopener">查看官方 Trade-in 页面 ↗</a>
+     <div class="channel-note">个人职责：独立推进需求梳理、流程与页面信息整理、上线跟进及社群传播。</div>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="wrap">
+  <div class="section-head">
+   <div><div class="kicker">CONTENT THINKING / 内容表达优化</div><h2>把技术语言，改写成用户语言</h2></div>
+   <p class="section-intro">核心不是把参数写得更复杂，而是帮助用户快速理解参数与自身使用场景的关系。</p>
+  </div>
+  <div class="content-layout">
+   <div class="content-card">
+    <h3>从“参数罗列”到“场景解释”</h3><p>降低用户的认知成本，让产品信息更容易被理解和记住。</p>
+    <div class="compare">
+     <div><small>BEFORE / 原有表达</small><b>循环次数、容量、智能化控制</b><p>以技术参数为主，用户需要自行判断参数意味着什么。</p></div>
+     <div><small>AFTER / 优化方向</small><b>一次充放电能用多久？适合什么场景？</b><p>将参数转化为可感知的使用价值，辅助用户完成选型。</p></div>
+    </div>
+   </div>
+   <div class="content-card">
+    <h3>六项指标的前后变化</h3><p>通过同一指标的优化前后数值对照，直观看到内容表达与运营机制的调整。</p>
+    <div class="metric-dashboard">
+     <div class="metric-tile"><div class="metric-title"><span class="metric-icon">◷</span>邮件平均阅读时长</div><div class="metric-values"><span class="metric-before">15s</span><span class="metric-arrow">→</span><strong class="metric-after">32s</strong></div><span class="metric-change">提升约 113%</span></div>
+     <div class="metric-tile"><div class="metric-title"><span class="metric-icon">✉</span>EDM 打开率</div><div class="metric-values"><span class="metric-before">2.9%</span><span class="metric-arrow">→</span><strong class="metric-after">5.1%</strong></div><span class="metric-change">提升 2.2 个百分点</span></div>
+     <div class="metric-tile"><div class="metric-title"><span class="metric-icon">↗</span>邮件转化率</div><div class="metric-values"><span class="metric-before">0.4%</span><span class="metric-arrow">→</span><strong class="metric-after">1.3%</strong></div><span class="metric-change">提升 0.9 个百分点</span></div>
+     <div class="metric-tile"><div class="metric-title"><span class="metric-icon">▧</span>场景化内容占比</div><div class="metric-values"><span class="metric-before">不到 10%</span><span class="metric-arrow">→</span><strong class="metric-after">约 40%</strong></div><span class="metric-change">占比明显提高</span></div>
+     <div class="metric-tile"><div class="metric-title"><span class="metric-icon">☷</span>用户评论板块</div><div class="metric-values"><span class="metric-before">0</span><span class="metric-arrow">→</span><strong class="metric-after">1 个</strong></div><span class="metric-change">从无到有 · 完成上线</span></div>
+     <div class="metric-tile"><div class="metric-title"><span class="metric-icon">⌁</span>邮件标题长度</div><div class="metric-values"><span class="metric-before">约 12 词</span><span class="metric-arrow">→</span><strong class="metric-after">约 6 词</strong></div><span class="metric-change">缩短约 50%</span></div>
+    </div>
+    <div class="metric-footnote">注：以上为项目复盘中使用的前后对比数据；正式投递前建议核对统计周期、样本范围及指标定义，确保口径一致。</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section dark" id="impact-detail">
+ <div class="wrap">
+  <div class="section-head">
+   <div><div class="kicker">R / RESULT</div><h2>内容不止带来互动，更推动业务转化</h2></div>
+   <p class="section-intro">项目执行两周后，核心运营指标达到预设目标；结合黑五及 Prime Day Fall 大促优先宣发资源，相关策略进一步支持年度增长。</p>
+  </div>
+  <div class="results">
+   <div class="result-main"><div class="big">+12%</div><h3>品牌年度营收同比增长</h3><p>社区运营及相关内容驱动的贡献占比达 35%。该增长为大促资源与项目策略共同作用的结果。</p></div>
+   <div class="result-side">
+    <div class="result-mini"><b>+52%</b><span>社群用户 CVR 提升</span><small>对比同期未触达用户</small></div>
+    <div class="result-mini"><b>-35%</b><span>参数混淆类咨询下降</span><small>用户理解成本降低</small></div>
+    <div class="result-mini"><b>+20%</b><span>新品邮件 CTR 提升</span><small>内容与推送优化后</small></div>
+    <div class="result-mini"><b>18%</b><span>Trade-in 订单占比</span><small>占总订单量</small></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section dark" style="padding-top:15px">
+ <div class="wrap contribution">
+  <div><div class="kicker">MY CONTRIBUTION / 个人贡献</div><h3>我做的不只是内容执行，而是把用户问题转化为运营动作。</h3><p>从数据复盘、内容策略到机制落地与效果优化，围绕用户认知障碍推进项目执行。</p></div>
+  <div class="tasks">
+   <div class="task"><div class="icon">01</div><div><b>参与用户需求分析</b><p>复盘独立站 User Flow、社群 NPS 调研及客服咨询数据，协助识别选择困难与升级动力不足两类问题。</p></div></div>
+   <div class="task"><div class="icon">02</div><div><b>参与社群专项活动策划与落地</b><p>围绕“认知—信任—转化”设计内容运营方向，联动 KOL 实测、选型指南、App Push 与 EDM。</p></div></div>
+   <div class="task"><div class="icon">03</div><div><b>负责推动 Trade-in 官方板块上线</b><p>将旧设备回收估值与新品优惠绑定，并在社群公示成功案例，降低老用户升级门槛。</p></div></div>
+   <div class="task"><div class="icon">04</div><div><b>跟踪数据并持续优化</b><p>监测阅读时长、邮件打开与点击、用户咨询及转化数据，调整内容呈现、标题和推送时间。</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="section">
+ <div class="wrap">
+  <div class="section-head">
+   <div><div class="kicker">WHAT I LEARNED / 能力沉淀</div><h2>这段经历体现的运营能力</h2></div>
+   <p class="section-intro">面向新媒体运营岗位，我能将用户反馈转化为内容选题，再通过数据复盘验证内容是否真正解决问题。</p>
+  </div>
+  <div class="flow">
+   <div class="flow-step"><div class="step">01</div><h3>用户洞察</h3><p>从行为数据、社群反馈和客服问题中识别需求与内容机会。</p></div>
+   <div class="flow-step"><div class="step">02</div><h3>内容策划</h3><p>把复杂产品信息转化为场景化、易理解的内容表达。</p></div>
+   <div class="flow-step"><div class="step">03</div><h3>渠道协同</h3><p>结合社群、KOL、App Push 与 EDM 推进用户沟通。</p></div>
+   <div class="flow-step"><div class="step">04</div><h3>数据复盘</h3><p>用阅读、点击、咨询和转化指标持续优化运营动作。</p></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer class="footer"><div class="wrap footer-in"><b>PORTFOLIO / COMMUNITY & CONTENT OPERATIONS</b><span>EcoFlow「进化系列」社群专项运营案例 · Based on internship project report</span></div></footer>
+</body>
+</html>
